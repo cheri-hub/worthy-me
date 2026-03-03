@@ -1,0 +1,23 @@
+pt-BR:
+  errors:
+    unauthorized: "Acesso não autorizado."
+    not_found: "Recurso não encontrado."
+    week_anchors:
+      limit_reached: "Você já atingiu o limite de 5 âncoras por semana."
+    magic_block_notes:
+      not_found: "Nota não encontrada."
+    daily_pills:
+      not_found: "Nenhuma pílula disponível."
+
+  psyche_records:
+    micro_actions:
+      id_state: "Respire fundo 4 vezes. Você não precisa resolver tudo agora."
+      ego_state: "Ótimo. Permaneça presente e deixe o dia fluir."
+      superego_state: "Você já fez o suficiente. Solte a auto-cobrança por este momento."
+
+  devise:
+    sessions:
+      signed_in: "Login realizado com sucesso."
+      signed_out: "Logout realizado com sucesso."
+    registrations:
+      signed_up: "Conta criada com sucesso."
